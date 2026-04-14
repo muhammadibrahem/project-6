@@ -1,0 +1,55 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    text-align: center;
+    padding: 3rem;
+}
+
+body.dark-mode {
+    background-color: black;
+    color: #ffffff;
+    transition: background 0.3s linear, color 0.3s linear;
+    -webkit-transition: background 0.3s linear, color 0.3s linear;
+    -moz-transition: background 0.3s linear, color 0.3s linear;
+    -ms-transition: background 0.3s linear, color 0.3s linear;
+    -o-transition: background 0.3s linear, color 0.3s linear;
+}
+
+label {
+    background-color: black;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: inline-block;
+    user-select: none;
+    cursor: pointer;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    transition: background 0.3s linear;
+    -webkit-transition: background 0.3s linear;
+    -moz-transition: background 0.3s linear;
+    -ms-transition: background 0.3s linear;
+    -o-transition: background 0.3s linear;
+}
+
+.toggle-container {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+
+body.dark-mode label {
+    background-color: #ffffff;
+}
+
+input {
+    visibility: hidden;
+}
